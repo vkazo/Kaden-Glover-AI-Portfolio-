@@ -28,7 +28,7 @@ I'm an AI student at Houston Central College specializing in deep learning, natu
 | Course | Title |
 |---|---|
 | ITAI 2376 | Deep Learning |
-| ITAI 2377 | Applied AI Systems |
+
 
 ---
 
@@ -117,5 +117,5 @@ Academic analysis of NLP challenges through the lens of Denis Villeneuve's *Arri
 ## Contact
 
 - **GitHub:** [github.com/vkazo](https://github.com/vkazo)
-- **Email:** *(add your HCC email)*
-- **LinkedIn:** *(add your LinkedIn URL)*
+- **Email:** W213514349@student.hccs.edu
+
